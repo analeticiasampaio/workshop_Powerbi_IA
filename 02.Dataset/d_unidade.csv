@@ -1,0 +1,11 @@
+﻿ID Unidade,Unidade,Tipo,Bairro,Cidade,Zona,Data de Inauguração,Status
+1,Centro,Unidade de Atendimento,Centro,Rio de Janeiro,Central,2009-03-02,Ativo
+2,Copacabana,Unidade de Atendimento,Copacabana,Rio de Janeiro,Zona Sul,2011-08-15,Ativo
+3,Botafogo,Unidade de Atendimento,Botafogo,Rio de Janeiro,Zona Sul,2014-05-05,Ativo
+4,Tijuca,Unidade de Atendimento,Tijuca,Rio de Janeiro,Zona Norte,2012-10-01,Ativo
+5,Barra da Tijuca,Unidade de Atendimento,Barra da Tijuca,Rio de Janeiro,Zona Oeste,2015-02-02,Ativo
+6,Méier,Unidade de Atendimento,Méier,Rio de Janeiro,Zona Norte,2017-06-12,Ativo
+7,Campo Grande,Unidade de Atendimento,Campo Grande,Rio de Janeiro,Zona Oeste,2019-09-02,Ativo
+8,Niterói - Icaraí,Unidade de Atendimento,Icaraí,Niterói,Região Metropolitana,2021-04-05,Ativo
+9,Recreio,Unidade de Atendimento,Recreio dos Bandeirantes,Rio de Janeiro,Zona Oeste,2026-03-02,Ativo
+10,Coleta Domiciliar,Coleta Domiciliar,,Rio de Janeiro,Atende toda a cidade,2020-07-01,Ativo

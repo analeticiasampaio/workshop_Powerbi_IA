@@ -1,0 +1,18 @@
+﻿ID Convênio,Convênio,Operadora,Modalidade ANS,Categoria do Plano,Abrangência,Prazo de Pagamento (dias),Exige Autorização Prévia,Início do Contrato,Fim do Contrato,Status
+1,Particular,Particular,Particular,Particular,—,0,Não,2009-03-02,,Ativo
+2,Guanabara Essencial,Guanabara Saúde,Medicina de Grupo,Básico,Regional,45,Não,2012-01-10,,Ativo
+3,Guanabara Plus,Guanabara Saúde,Medicina de Grupo,Intermediário,Regional,45,Não,2012-01-10,,Ativo
+4,Guanabara Premium,Guanabara Saúde,Medicina de Grupo,Premium,Nacional,45,Sim,2014-06-01,,Ativo
+5,Atlântica Clássico,Atlântica Seguros Saúde,Seguradora Especializada em Saúde,Intermediário,Nacional,60,Não,2011-03-15,,Ativo
+6,Atlântica Executivo,Atlântica Seguros Saúde,Seguradora Especializada em Saúde,Premium,Nacional,60,Sim,2011-03-15,,Ativo
+7,Atlântica Prestige,Atlântica Seguros Saúde,Seguradora Especializada em Saúde,Premium,Internacional,60,Sim,2018-09-01,,Ativo
+8,Coop Rio Básico,Coop Saúde Rio,Cooperativa Médica,Básico,Regional,30,Não,2010-05-20,,Ativo
+9,Coop Rio Flex,Coop Saúde Rio,Cooperativa Médica,Intermediário,Regional,30,Não,2010-05-20,,Ativo
+10,Coop Rio Total,Coop Saúde Rio,Cooperativa Médica,Premium,Nacional,30,Sim,2016-02-01,,Ativo
+11,Carioca Med 100,Carioca Med,Medicina de Grupo,Básico,Regional,45,Não,2015-07-07,,Ativo
+12,Carioca Med 200,Carioca Med,Medicina de Grupo,Intermediário,Regional,45,Não,2015-07-07,,Ativo
+13,Saúde Servidor RJ,Associação Saúde Servidor RJ,Autogestão,Intermediário,Estadual,90,Sim,2013-04-01,,Ativo
+14,Portuários Saúde,Caixa de Assistência dos Portuários,Autogestão,Intermediário,Nacional,90,Sim,2017-11-01,,Ativo
+15,Mar Azul Saúde,Mar Azul Planos de Saúde,Medicina de Grupo,Básico,Regional,60,Não,2019-03-01,,Ativo
+16,Sol Nascente Planos,Sol Nascente Assistência Médica,Medicina de Grupo,Básico,Regional,60,Não,2016-08-01,2025-06-30,Inativo
+17,SUS - Convênio Municipal,Secretaria Municipal de Saúde,Público (SUS),Público,Municipal,120,Sim,2020-01-02,,Ativo

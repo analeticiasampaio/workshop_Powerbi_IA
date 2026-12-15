@@ -1,0 +1,103 @@
+﻿ID Procedimento,Procedimento,Código Interno,Setor,Material Biológico,Jejum,Prazo (dias úteis),Realização,Complexidade,Preço Particular (R$),Status
+1,Hemograma completo,HEM001,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"25,9",Ativo
+2,Contagem de plaquetas,HEM002,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"12,9",Ativo
+3,Reticulócitos,HEM003,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"15,9",Ativo
+4,Velocidade de hemossedimentação (VHS),HEM004,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"11,9",Ativo
+5,Tempo de protrombina (TP/INR),HEM005,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"18,9",Ativo
+6,Tempo de tromboplastina parcial ativada (TTPA),HEM006,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"18,9",Ativo
+7,Tipagem sanguínea ABO/Rh,HEM007,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"19,9",Ativo
+8,Coombs indireto,HEM008,Hematologia,Sangue,Não necessário,2,Interno,Média,"29,9",Ativo
+9,Fibrinogênio,HEM009,Hematologia,Sangue,Não necessário,1,Interno,Baixa,"24,9",Ativo
+10,D-dímero,HEM010,Hematologia,Sangue,Não necessário,1,Interno,Média,"69,9",Ativo
+11,Glicose (glicemia de jejum),BIO001,Bioquímica,Sangue,8 horas,1,Interno,Baixa,"9,9",Ativo
+12,Hemoglobina glicada (HbA1c),BIO002,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"29,9",Ativo
+13,Colesterol total,BIO003,Bioquímica,Sangue,4 horas,1,Interno,Baixa,"11,9",Ativo
+14,Colesterol HDL,BIO004,Bioquímica,Sangue,4 horas,1,Interno,Baixa,"13,9",Ativo
+15,Colesterol LDL,BIO005,Bioquímica,Sangue,4 horas,1,Interno,Baixa,"13,9",Ativo
+16,Triglicerídeos,BIO006,Bioquímica,Sangue,12 horas,1,Interno,Baixa,"13,9",Ativo
+17,Creatinina,BIO007,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"10,9",Ativo
+18,Ureia,BIO008,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"10,9",Ativo
+19,Ácido úrico,BIO009,Bioquímica,Sangue,4 horas,1,Interno,Baixa,"11,9",Ativo
+20,TGO (AST),BIO010,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"12,9",Ativo
+21,TGP (ALT),BIO011,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"12,9",Ativo
+22,Gama GT,BIO012,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"14,9",Ativo
+23,Fosfatase alcalina,BIO013,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"14,9",Ativo
+24,Bilirrubinas total e frações,BIO014,Bioquímica,Sangue,4 horas,1,Interno,Baixa,"16,9",Ativo
+25,Proteínas totais e frações,BIO015,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"17,9",Ativo
+26,Albumina,BIO016,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"12,9",Ativo
+27,Sódio,BIO017,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"10,9",Ativo
+28,Potássio,BIO018,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"10,9",Ativo
+29,Cálcio,BIO019,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"11,9",Ativo
+30,Magnésio,BIO020,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"14,9",Ativo
+31,Ferro sérico,BIO021,Bioquímica,Sangue,4 horas,1,Interno,Baixa,"15,9",Ativo
+32,Ferritina,BIO022,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"34,9",Ativo
+33,Transferrina,BIO023,Bioquímica,Sangue,Não necessário,2,Interno,Baixa,"29,9",Ativo
+34,Amilase,BIO024,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"16,9",Ativo
+35,Lipase,BIO025,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"19,9",Ativo
+36,Creatinofosfoquinase (CK),BIO026,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"17,9",Ativo
+37,Desidrogenase láctica (LDH),BIO027,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"16,9",Ativo
+38,Curva glicêmica (TOTG 2 horas),BIO028,Bioquímica,Sangue,8 horas,1,Interno,Média,"39,9",Ativo
+39,Vitamina D (25-hidroxi),BIO029,Bioquímica,Sangue,Não necessário,2,Interno,Média,"59,9",Ativo
+40,Vitamina B12,BIO030,Bioquímica,Sangue,4 horas,2,Interno,Média,"39,9",Ativo
+41,Ácido fólico,BIO031,Bioquímica,Sangue,4 horas,2,Interno,Média,"39,9",Ativo
+42,Proteína C reativa (PCR),BIO032,Bioquímica,Sangue,Não necessário,1,Interno,Baixa,"19,9",Ativo
+43,TSH,HOR001,Hormônios,Sangue,Não necessário,2,Interno,Baixa,"29,9",Ativo
+44,T4 livre,HOR002,Hormônios,Sangue,Não necessário,2,Interno,Baixa,"29,9",Ativo
+45,T3 total,HOR003,Hormônios,Sangue,Não necessário,2,Interno,Baixa,"29,9",Ativo
+46,Insulina,HOR004,Hormônios,Sangue,8 horas,2,Interno,Média,"39,9",Ativo
+47,Cortisol,HOR005,Hormônios,Sangue,Não necessário,2,Interno,Média,"39,9",Ativo
+48,Prolactina,HOR006,Hormônios,Sangue,Não necessário,2,Interno,Média,"39,9",Ativo
+49,FSH,HOR007,Hormônios,Sangue,Não necessário,2,Interno,Média,"39,9",Ativo
+50,LH,HOR008,Hormônios,Sangue,Não necessário,2,Interno,Média,"39,9",Ativo
+51,Estradiol,HOR009,Hormônios,Sangue,Não necessário,2,Interno,Média,"44,9",Ativo
+52,Progesterona,HOR010,Hormônios,Sangue,Não necessário,2,Interno,Média,"44,9",Ativo
+53,Testosterona total,HOR011,Hormônios,Sangue,Não necessário,2,Interno,Média,"44,9",Ativo
+54,Testosterona livre,HOR012,Hormônios,Sangue,Não necessário,3,Interno,Média,"59,9",Ativo
+55,Beta-HCG quantitativo,HOR013,Hormônios,Sangue,Não necessário,1,Interno,Baixa,"39,9",Ativo
+56,Paratormônio (PTH),HOR014,Hormônios,Sangue,Não necessário,3,Interno,Média,"64,9",Ativo
+57,PSA total,HOR015,Hormônios,Sangue,Não necessário,2,Interno,Baixa,"39,9",Ativo
+58,PSA livre,HOR016,Hormônios,Sangue,Não necessário,2,Interno,Média,"49,9",Ativo
+59,Anti-TPO,IMU001,Imunologia,Sangue,Não necessário,3,Interno,Média,"54,9",Ativo
+60,HIV 1 e 2 (anticorpos),IMU002,Imunologia,Sangue,Não necessário,2,Interno,Média,"49,9",Ativo
+61,Hepatite B (HBsAg),IMU003,Imunologia,Sangue,Não necessário,3,Interno,Média,"39,9",Ativo
+62,Anti-HBs,IMU004,Imunologia,Sangue,Não necessário,3,Interno,Média,"39,9",Ativo
+63,Hepatite C (anti-HCV),IMU005,Imunologia,Sangue,Não necessário,3,Interno,Média,"49,9",Ativo
+64,Sífilis (VDRL),IMU006,Imunologia,Sangue,Não necessário,2,Interno,Baixa,"19,9",Ativo
+65,Toxoplasmose IgG e IgM,IMU007,Imunologia,Sangue,Não necessário,3,Interno,Média,"59,9",Ativo
+66,Rubéola IgG e IgM,IMU008,Imunologia,Sangue,Não necessário,3,Interno,Média,"59,9",Ativo
+67,Citomegalovírus IgG e IgM,IMU009,Imunologia,Sangue,Não necessário,3,Interno,Média,"69,9",Ativo
+68,Dengue NS1,IMU010,Imunologia,Sangue,Não necessário,1,Interno,Média,"79,9",Ativo
+69,Dengue IgG e IgM,IMU011,Imunologia,Sangue,Não necessário,2,Interno,Média,"79,9",Ativo
+70,Fator reumatoide,IMU012,Imunologia,Sangue,Não necessário,2,Interno,Baixa,"24,9",Ativo
+71,FAN (fator antinuclear),IMU013,Imunologia,Sangue,Não necessário,5,Interno,Média,"54,9",Ativo
+72,IgE total,IMU014,Imunologia,Sangue,Não necessário,3,Interno,Média,"39,9",Ativo
+73,Urina tipo I (EAS),URO001,Uroanálise,Urina,Não necessário,1,Interno,Baixa,"14,9",Ativo
+74,Microalbuminúria,URO002,Uroanálise,Urina,Não necessário,2,Interno,Baixa,"29,9",Ativo
+75,Proteinúria de 24 horas,URO003,Uroanálise,Urina de 24 horas,Não necessário,2,Interno,Baixa,"29,9",Ativo
+76,Urocultura com antibiograma,MIC001,Microbiologia,Urina,Não necessário,4,Interno,Média,"39,9",Ativo
+77,Hemocultura,MIC002,Microbiologia,Sangue,Não necessário,5,Interno,Média,"89,9",Ativo
+78,Cultura de secreção vaginal,MIC003,Microbiologia,Secreção,Não necessário,4,Interno,Média,"59,9",Ativo
+79,Teste rápido de antígeno COVID-19,MIC004,Microbiologia,Swab nasofaríngeo,Não necessário,1,Interno,Baixa,"89,9",Ativo
+80,Teste rápido Influenza A e B,MIC005,Microbiologia,Swab nasofaríngeo,Não necessário,1,Interno,Baixa,"89,9",Ativo
+81,Parasitológico de fezes (EPF),PAR001,Parasitologia,Fezes,Não necessário,3,Interno,Baixa,"19,9",Ativo
+82,Sangue oculto nas fezes,PAR002,Parasitologia,Fezes,Não necessário,2,Interno,Baixa,"24,9",Ativo
+83,COVID-19 por RT-PCR,MOL001,Biologia Molecular,Swab nasofaríngeo,Não necessário,2,Interno,Alta,"149,9",Ativo
+84,HPV por PCR,MOL002,Biologia Molecular,Secreção,Não necessário,10,Apoio,Alta,"249,9",Ativo
+85,Carga viral do HIV,MOL003,Biologia Molecular,Sangue,Não necessário,10,Apoio,Alta,"299,9",Ativo
+86,Clamídia e gonococo por PCR,MOL004,Biologia Molecular,Urina,Não necessário,7,Apoio,Alta,"199,9",Ativo
+87,Cariótipo em sangue periférico,GEN001,Genética,Sangue,Não necessário,20,Apoio,Alta,"590,0",Ativo
+88,Teste de paternidade (DNA),GEN002,Genética,Swab bucal,Não necessário,15,Apoio,Alta,"890,0",Ativo
+89,Painel genético de trombofilia,GEN003,Genética,Sangue,Não necessário,15,Apoio,Alta,"690,0",Ativo
+90,Sexagem fetal,GEN004,Genética,Sangue,Não necessário,5,Apoio,Alta,"290,0",Ativo
+91,Toxicológico de larga janela (cabelo),TOX001,Toxicologia,Cabelo ou pelo,Não necessário,10,Apoio,Média,"189,9",Ativo
+92,Chumbo sérico,TOX002,Toxicologia,Sangue,Não necessário,7,Apoio,Média,"89,9",Ativo
+93,Dosagem de lítio,TOX003,Toxicologia,Sangue,Não necessário,3,Apoio,Média,"49,9",Ativo
+94,IgE específica - ácaro,ALE001,Alergia,Sangue,Não necessário,5,Apoio,Média,"59,9",Ativo
+95,IgE específica - leite de vaca,ALE002,Alergia,Sangue,Não necessário,5,Apoio,Média,"59,9",Ativo
+96,IgE específica - camarão,ALE003,Alergia,Sangue,Não necessário,5,Apoio,Média,"59,9",Ativo
+97,Citologia oncótica (Papanicolau),CIT001,Citopatologia,Secreção,Não necessário,10,Apoio,Média,"69,9",Ativo
+98,Exame anatomopatológico (biópsia),ANP001,Anatomia Patológica,Tecido,Não necessário,10,Apoio,Alta,"249,9",Ativo
+99,Teste do pezinho ampliado,NEO001,Triagem Neonatal,Sangue (papel filtro),Não necessário,7,Apoio,Alta,"249,9",Ativo
+100,Teste rápido de anticorpos COVID-19,IMU015,Imunologia,Sangue,Não necessário,1,Interno,Baixa,"59,9",Inativo
+101,Taxa de coleta domiciliar,ATD001,Atendimento,—,—,0,Interno,—,"60,0",Ativo
+102,Taxa de urgência,ATD002,Atendimento,—,—,0,Interno,—,"40,0",Ativo

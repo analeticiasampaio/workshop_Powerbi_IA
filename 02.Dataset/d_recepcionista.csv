@@ -1,0 +1,84 @@
+﻿ID Recepcionista,Recepcionista,Sexo,Cargo,ID Unidade,Turno,Data de Admissão,Data de Desligamento,Status
+1,Letícia Rocha Pereira,F,Líder de Recepção,1,Manhã,2016-07-15,,Ativo
+2,Michele Freitas Cardoso,F,Recepcionista II,1,Tarde,2016-12-23,,Ativo
+3,Jéssica Almeida Barbosa,F,Recepcionista III,1,Manhã,2022-11-27,,Ativo
+4,Lucas Oliveira Carvalho,M,Recepcionista III,1,Integral,2020-04-17,,Ativo
+5,André Nunes Duarte,M,Recepcionista I,1,Tarde,2024-04-13,2025-09-13,Desligado
+6,Michele Pinto Freitas,F,Recepcionista I,1,Integral,2025-10-14,,Ativo
+7,Eduarda Carvalho Vieira,F,Recepcionista III,1,Manhã,2021-07-25,,Ativo
+8,Kelly Martins Oliveira,F,Recepcionista II,1,Integral,2013-10-20,,Ativo
+9,Vanessa Ramos Dias,F,Recepcionista I,1,Tarde,2015-10-29,,Ativo
+10,Vanessa Castro Dias,F,Líder de Recepção,2,Tarde,2017-07-29,,Ativo
+11,Paulo Souza Monteiro,M,Recepcionista II,2,Tarde,2017-09-15,2025-11-19,Desligado
+12,Camila Pinto Almeida,F,Recepcionista II,2,Tarde,2025-12-12,,Ativo
+13,Jéssica Martins Marques,F,Recepcionista II,2,Manhã,2015-05-23,,Ativo
+14,Simone Machado Medeiros,F,Recepcionista III,2,Integral,2017-08-10,2026-06-02,Desligado
+15,Tatiane Carvalho Santos,F,Recepcionista III,2,Manhã,2026-07-11,,Ativo
+16,Vanessa Santos Duarte,F,Recepcionista III,2,Tarde,2013-08-29,,Ativo
+17,Leonardo Pinto Medeiros,M,Recepcionista III,2,Integral,2015-10-08,,Ativo
+18,Luana Reis Ramos,F,Recepcionista III,2,Manhã,2021-06-26,,Ativo
+19,Larissa Pinto Machado,F,Líder de Recepção,3,Manhã,2019-03-16,,Ativo
+20,Mariana Cardoso Silva,F,Recepcionista I,3,Tarde,2017-08-21,,Ativo
+21,Felipe Moreira Martins,M,Recepcionista III,3,Integral,2021-07-05,,Ativo
+22,Priscila Ramos Mendes,F,Recepcionista II,3,Integral,2020-06-19,2025-08-02,Desligado
+23,Isabela Teixeira Almeida,F,Recepcionista II,3,Integral,2025-08-31,,Ativo
+24,Beatriz Moraes Teixeira,F,Recepcionista III,3,Manhã,2022-08-16,2025-01-12,Desligado
+25,Beatriz Vieira Mendes,F,Recepcionista III,3,Integral,2025-02-13,,Ativo
+26,Cristiane Silva Santos,F,Líder de Recepção,4,Manhã,2021-12-08,,Ativo
+27,Thaís Moreira Martins,F,Recepcionista III,4,Tarde,2020-08-10,,Ativo
+28,Bruno Moreira Ramos,M,Recepcionista I,4,Integral,2013-11-19,,Ativo
+29,Priscila Rocha Nunes,F,Recepcionista III,4,Manhã,2023-01-26,2025-03-15,Desligado
+30,Bruno Rocha Monteiro,M,Recepcionista III,4,Manhã,2025-03-30,,Ativo
+31,Raquel Soares Reis,F,Recepcionista I,4,Manhã,2012-12-09,2025-12-06,Desligado
+32,Paulo Moreira Dias,M,Recepcionista I,4,Manhã,2026-01-03,,Ativo
+33,Rodrigo Machado Souza,M,Recepcionista II,4,Manhã,2019-12-29,,Ativo
+34,Michele Soares Lima,F,Líder de Recepção,5,Manhã,2019-01-11,,Ativo
+35,Aline Almeida Marques,F,Recepcionista II,5,Manhã,2016-07-13,,Ativo
+36,Rafael Nunes Silva,M,Recepcionista II,5,Tarde,2022-07-02,,Ativo
+37,Leonardo Monteiro Lopes,M,Recepcionista II,5,Manhã,2017-03-18,,Ativo
+38,Beatriz Ramos Barbosa,F,Recepcionista III,5,Tarde,2020-11-18,,Ativo
+39,Isabela Marques Reis,F,Recepcionista III,5,Manhã,2019-01-09,2025-09-24,Desligado
+40,Natália Martins Carvalho,F,Recepcionista III,5,Manhã,2025-10-13,,Ativo
+41,Patrícia Lopes Ferreira,F,Recepcionista II,5,Manhã,2022-10-19,,Ativo
+42,Beatriz Lima Rocha,F,Líder de Recepção,6,Integral,2024-09-06,,Ativo
+43,Raquel Santos Dias,F,Recepcionista II,6,Integral,2022-08-26,2026-03-20,Desligado
+44,Carolina Cardoso Carvalho,F,Recepcionista II,6,Manhã,2026-04-24,,Ativo
+45,Bruna Costa Ramos,F,Recepcionista I,6,Manhã,2020-07-30,,Ativo
+46,Thaís Teixeira Souza,F,Recepcionista I,6,Manhã,2022-04-21,2025-01-17,Desligado
+47,Letícia Pinto Pereira,F,Recepcionista I,6,Manhã,2025-02-24,,Ativo
+48,Luana Ferreira Cardoso,F,Líder de Recepção,7,Manhã,2019-09-15,,Ativo
+49,Lucas Castro Cardoso,M,Recepcionista III,7,Tarde,2024-06-11,,Ativo
+50,Renata Dias Almeida,F,Recepcionista I,7,Manhã,2020-08-28,,Ativo
+51,Débora Medeiros Castro,F,Recepcionista III,7,Tarde,2021-06-30,,Ativo
+52,Kelly Machado Silva,F,Líder de Recepção,8,Integral,2022-06-06,,Ativo
+53,Débora Ferreira Costa,F,Recepcionista II,8,Manhã,2023-06-15,2026-09-10,Desligado
+54,João Carvalho Castro,M,Recepcionista II,8,Manhã,2026-09-19,,Ativo
+55,Eduarda Souza Marques,F,Recepcionista II,8,Integral,2023-05-29,,Ativo
+56,Vinícius Monteiro Reis,M,Recepcionista II,8,Tarde,2023-03-29,,Ativo
+57,Henrique Lopes Barbosa,M,Líder de Recepção,9,Integral,2026-02-10,,Ativo
+58,Aline Ramos Dias,F,Recepcionista II,9,Integral,2026-02-10,2026-05-28,Desligado
+59,Juliana Duarte Barbosa,F,Recepcionista II,9,Integral,2026-06-27,,Ativo
+60,Kelly Costa Nascimento,F,Recepcionista II,9,Integral,2026-02-10,2026-09-28,Desligado
+61,Débora Monteiro Vieira,F,Recepcionista II,9,Tarde,2026-10-12,,Ativo
+62,Jéssica Gomes Lopes,F,Líder de Coleta Domiciliar,10,Manhã,2022-09-26,,Ativo
+63,Luana Ribeiro Soares,F,Atendente de Coleta Domiciliar,10,Manhã,2024-03-20,,Ativo
+64,Camila Nascimento Gomes,F,Atendente de Coleta Domiciliar,10,Manhã,2023-02-07,,Ativo
+65,Cristiane Souza Nunes,F,Recepcionista Volante,1,Integral,2023-12-18,,Ativo
+66,Juliana Almeida Barbosa,F,Recepcionista Volante,1,Manhã,2019-06-21,,Ativo
+67,Fábio Lopes Soares,M,Recepcionista Volante,1,Tarde,2022-07-28,,Ativo
+68,Renata Souza Carvalho,F,Recepcionista Volante,1,Tarde,2021-02-25,,Ativo
+69,Beatriz Vieira Machado,F,Recepcionista Volante,1,Tarde,2019-02-20,,Ativo
+70,Ana Oliveira Costa,F,Recepcionista I,7,Manhã,2017-09-26,2020-01-06,Desligado
+71,Jéssica Reis Carvalho,F,Recepcionista I,5,Manhã,2021-01-05,2024-07-19,Desligado
+72,Rafael Ramos Vieira,M,Recepcionista I,3,Integral,2017-06-09,2023-10-15,Desligado
+73,Raquel Medeiros Carvalho,F,Recepcionista I,3,Integral,2015-05-23,2024-06-26,Desligado
+74,Cristiane Lima Dias,F,Recepcionista II,5,Integral,2018-03-26,2021-01-24,Desligado
+75,Larissa Souza Moreira,F,Recepcionista II,3,Manhã,2015-03-14,2021-06-17,Desligado
+76,Aline Fernandes Teixeira,F,Recepcionista I,6,Manhã,2014-03-06,2017-01-26,Desligado
+77,Simone Barbosa Nunes,F,Recepcionista I,1,Integral,2016-06-20,2018-08-09,Desligado
+78,Ana Pereira Lopes,F,Recepcionista II,7,Manhã,2020-02-15,2021-10-30,Desligado
+79,Kelly Almeida Soares,F,Recepcionista I,5,Manhã,2021-12-23,2023-05-18,Desligado
+80,Carlos Castro Silva,M,Recepcionista II,2,Manhã,2021-08-10,2023-01-09,Desligado
+81,Daniela Carvalho Almeida,F,Recepcionista I,6,Tarde,2016-02-15,2022-10-25,Desligado
+82,Juliana Almeida Gomes,F,Recepcionista II,5,Tarde,2015-12-20,2021-02-17,Desligado
+83,Raquel Silva Ribeiro,F,Recepcionista II,4,Integral,2015-09-29,2020-08-02,Desligado
