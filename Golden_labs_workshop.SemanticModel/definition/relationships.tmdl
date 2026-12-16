@@ -28,10 +28,6 @@ relationship 2913d6ec-652b-4102-b3ab-039d4e6889fa
 	fromColumn: d_unidade.'Data de Inauguração'
 	toColumn: LocalDateTable_7abbeabf-5da7-4556-8009-1582e1bdb11b.Date
 
-relationship AutoDetected_0fb239b6-2a30-44d9-ad42-bd6904992a0e
-	fromColumn: d_recepcionista.'ID Unidade'
-	toColumn: d_unidade.'ID Unidade'
-
 relationship 0515699c-89aa-452d-ad4b-f0e54ec0b688
 	joinOnDateBehavior: datePartOnly
 	fromColumn: f_atendimento.'Data/Hora Atendimento'
@@ -42,35 +38,10 @@ relationship 8a946fee-747a-490f-8521-276314a1822f
 	fromColumn: f_atendimento.'Data/Hora Liberação'
 	toColumn: LocalDateTable_640fad22-5ff7-48d3-9b05-9100e9607386.Date
 
-relationship AutoDetected_0b259de8-fe38-413f-bdc4-2cc7bc68ab40
-	fromColumn: f_atendimento.'ID Convênio'
-	toColumn: d_convenio.'ID Convênio'
-
-relationship AutoDetected_f7f84b9f-fc2e-4a8e-abdb-d1a30ff6895e
-	fromColumn: f_atendimento.'ID Paciente'
-	toColumn: d_paciente.'ID Paciente'
-
-relationship AutoDetected_4e9efddb-471a-4670-8310-ee98c8b9cba5
-	fromColumn: f_atendimento.'ID Procedimento'
-	toColumn: d_procedimento.'ID Procedimento'
-
-relationship AutoDetected_fbbfc3e2-6fcf-4478-a3fe-6119f79bd594
-	fromColumn: f_atendimento.'ID Recepcionista'
-	toColumn: d_recepcionista.'ID Recepcionista'
-
-relationship AutoDetected_5d93d522-27de-4d26-ad0f-ab365b6d8995
-	isActive: false
-	fromColumn: f_atendimento.'ID Unidade'
-	toColumn: d_unidade.'ID Unidade'
-
 relationship b75a9d10-e014-4f7d-8ac3-021864adcfde
 	joinOnDateBehavior: datePartOnly
 	fromColumn: f_meta.Mês
 	toColumn: LocalDateTable_bdf3879b-86e7-4c9a-bafb-b4501eccf4a2.Date
-
-relationship AutoDetected_bf862e5c-2b0b-4ef3-8c46-441f705d7b61
-	fromColumn: f_meta.'ID Unidade'
-	toColumn: d_unidade.'ID Unidade'
 
 relationship 93790265-fe82-41e6-9e34-32c82243bfcc
 	joinOnDateBehavior: datePartOnly

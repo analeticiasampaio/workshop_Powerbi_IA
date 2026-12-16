@@ -5,7 +5,7 @@ table d_recepcionista
 		dataType: int64
 		formatString: 0
 		lineageTag: 0c39c40f-9cd7-439e-bcdf-17f8602e5f9c
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: ID Recepcionista
 
 		annotation SummarizationSetBy = Automatic
@@ -38,7 +38,7 @@ table d_recepcionista
 		dataType: int64
 		formatString: 0
 		lineageTag: e7e05029-1e5e-46fe-a776-803d0ba6906a
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: ID Unidade
 
 		annotation SummarizationSetBy = Automatic

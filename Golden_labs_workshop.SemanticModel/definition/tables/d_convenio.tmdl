@@ -5,7 +5,7 @@ table d_convenio
 		dataType: int64
 		formatString: 0
 		lineageTag: 8cb1acbf-4ce4-44dd-afa5-69744340697c
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: ID Convênio
 
 		annotation SummarizationSetBy = Automatic

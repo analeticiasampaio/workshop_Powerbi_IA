@@ -21,7 +21,7 @@ table f_meta
 		dataType: int64
 		formatString: 0
 		lineageTag: fffd51b2-5255-4aba-a9ea-2bcce399cf97
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: ID Unidade
 
 		annotation SummarizationSetBy = Automatic

@@ -44,7 +44,7 @@ table f_atendimento
 		dataType: int64
 		formatString: 0
 		lineageTag: fd6de6a8-24d0-449d-a905-f1e25973f5a1
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: ID Recepcionista
 
 		annotation SummarizationSetBy = Automatic
@@ -53,7 +53,7 @@ table f_atendimento
 		dataType: int64
 		formatString: 0
 		lineageTag: eaf32ee1-23c3-4300-b75f-630df7beb19a
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: ID Convênio
 
 		annotation SummarizationSetBy = Automatic
@@ -62,7 +62,7 @@ table f_atendimento
 		dataType: int64
 		formatString: 0
 		lineageTag: e28464e1-498c-43be-b848-de1f7e7afe8d
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: ID Procedimento
 
 		annotation SummarizationSetBy = Automatic
