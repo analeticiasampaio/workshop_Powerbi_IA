@@ -58,11 +58,6 @@ table d_recepcionista
 		summarizeBy: none
 		sourceColumn: Data de Admissão
 
-		variation Variation
-			isDefault
-			relationship: 3efbe047-35a3-4b18-b870-0de966cc868c
-			defaultHierarchy: LocalDateTable_6e09534d-3e2c-4073-b771-e97795c2a456.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
@@ -73,11 +68,6 @@ table d_recepcionista
 		lineageTag: 52150f3a-a006-40fc-9dc4-c281af4d09a5
 		summarizeBy: none
 		sourceColumn: Data de Desligamento
-
-		variation Variation
-			isDefault
-			relationship: fabc2d1a-c694-405a-b4b9-90be6f476f1e
-			defaultHierarchy: LocalDateTable_b69c1b14-4ab1-4d83-af03-3d8987335a03.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 

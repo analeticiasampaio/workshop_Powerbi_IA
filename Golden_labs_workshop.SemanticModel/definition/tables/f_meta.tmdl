@@ -8,11 +8,6 @@ table f_meta
 		summarizeBy: none
 		sourceColumn: Mês
 
-		variation Variation
-			isDefault
-			relationship: b75a9d10-e014-4f7d-8ac3-021864adcfde
-			defaultHierarchy: LocalDateTable_bdf3879b-86e7-4c9a-bafb-b4501eccf4a2.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date

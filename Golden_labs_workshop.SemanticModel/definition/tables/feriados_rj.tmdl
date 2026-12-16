@@ -8,11 +8,6 @@ table feriados_rj
 		summarizeBy: none
 		sourceColumn: Data
 
-		variation Variation
-			isDefault
-			relationship: 93790265-fe82-41e6-9e34-32c82243bfcc
-			defaultHierarchy: LocalDateTable_a484bad5-47d6-457e-a3ae-0282db30617d.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date

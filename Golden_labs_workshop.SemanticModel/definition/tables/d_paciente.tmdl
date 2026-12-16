@@ -16,11 +16,6 @@ table d_paciente
 		summarizeBy: none
 		sourceColumn: Data de Nascimento
 
-		variation Variation
-			isDefault
-			relationship: ce056ed7-ca76-492d-8df3-884baf688e29
-			defaultHierarchy: LocalDateTable_b9f4de83-ba96-4ec3-986a-f8db43a00dbd.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date

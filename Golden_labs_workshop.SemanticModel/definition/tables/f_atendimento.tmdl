@@ -8,11 +8,6 @@ table f_atendimento
 		summarizeBy: none
 		sourceColumn: Data/Hora Atendimento
 
-		variation Variation
-			isDefault
-			relationship: 0515699c-89aa-452d-ad4b-f0e54ec0b688
-			defaultHierarchy: LocalDateTable_9234af20-39d6-4037-aacf-2770284f3648.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column 'ID Atendimento'
@@ -91,11 +86,6 @@ table f_atendimento
 		lineageTag: d994953a-bdae-4876-b1ca-0118761bd111
 		summarizeBy: none
 		sourceColumn: Data/Hora Liberação
-
-		variation Variation
-			isDefault
-			relationship: 8a946fee-747a-490f-8521-276314a1822f
-			defaultHierarchy: LocalDateTable_640fad22-5ff7-48d3-9b05-9100e9607386.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
