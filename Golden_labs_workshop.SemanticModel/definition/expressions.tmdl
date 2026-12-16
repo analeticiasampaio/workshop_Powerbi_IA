@@ -5,6 +5,7 @@ expression feriados_rj =
 		    Tipos = Table.TransformColumnTypes(Cabecalhos, {{"Data", type date}, {"Feriado", type text}, {"Abrangência", type text}})
 		in
 		    Tipos
+	lineageTag: 4d54a519-9c62-4750-b2db-b304e2637f68
 
 	annotation PBI_ResultType = Table
 

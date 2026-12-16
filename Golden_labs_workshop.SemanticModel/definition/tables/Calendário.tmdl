@@ -1,10 +1,12 @@
 table Calendário
+	lineageTag: 082efb5a-6977-4c8c-97df-ee765a25a274
 	dataCategory: Time
 
 	column Data
 		dataType: dateTime
 		isKey
 		formatString: dd/mm/yyyy
+		lineageTag: e506e135-4c3b-4b28-8a3d-eef68257efe4
 		summarizeBy: none
 		sourceColumn: Data
 
@@ -13,37 +15,43 @@ table Calendário
 	column Ano
 		dataType: int64
 		formatString: 0
+		lineageTag: 6e85eba1-640c-423b-b6c2-0b98ef1c5ca4
 		summarizeBy: none
 		sourceColumn: Ano
 
 	column 'Mês Número'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
+		lineageTag: 6303fe14-ffaa-4402-8c43-e7b2e8a5caa6
 		summarizeBy: none
 		sourceColumn: Mês Número
 
 	column Mês
 		dataType: string
+		lineageTag: 4af706f3-d5a6-4de7-8e12-d68c1c9e4eb7
 		summarizeBy: none
 		sourceColumn: Mês
 		sortByColumn: 'Mês Número'
 
 	column 'Mês Abrev'
 		dataType: string
+		lineageTag: 07e2c08a-b88c-4170-9104-aadae8ae49f0
 		summarizeBy: none
 		sourceColumn: Mês Abrev
 		sortByColumn: 'Mês Número'
 
 	column 'Ano Mês Número'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
+		lineageTag: f34166b8-78bd-4541-a577-3e1789f282aa
 		summarizeBy: none
 		sourceColumn: Ano Mês Número
 
 	column 'Ano Mês'
 		dataType: string
+		lineageTag: fc9380ea-0303-46be-a28c-2636e2648f25
 		summarizeBy: none
 		sourceColumn: Ano Mês
 		sortByColumn: 'Ano Mês Número'
@@ -51,6 +59,7 @@ table Calendário
 	column 'Início do Mês'
 		dataType: dateTime
 		formatString: dd/mm/yyyy
+		lineageTag: ae63985c-e8ba-46c6-a290-373977d1cd98
 		summarizeBy: none
 		sourceColumn: Início do Mês
 
@@ -58,13 +67,15 @@ table Calendário
 
 	column 'Trimestre Número'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
+		lineageTag: 6e328345-b57a-4779-849a-674cbe39704f
 		summarizeBy: none
 		sourceColumn: Trimestre Número
 
 	column Trimestre
 		dataType: string
+		lineageTag: 8662e864-cbc7-4526-a73c-50b758a01f59
 		summarizeBy: none
 		sourceColumn: Trimestre
 		sortByColumn: 'Trimestre Número'
@@ -72,18 +83,21 @@ table Calendário
 	column Dia
 		dataType: int64
 		formatString: 0
+		lineageTag: 801b1500-407b-4343-96e6-a588a0c935da
 		summarizeBy: none
 		sourceColumn: Dia
 
 	column 'Dia da Semana Número'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
+		lineageTag: 5e9cf0b6-99eb-4f4b-a8d5-10593042a06a
 		summarizeBy: none
 		sourceColumn: Dia da Semana Número
 
 	column 'Dia da Semana'
 		dataType: string
+		lineageTag: 0623045a-10af-4232-a26b-28f042e5b3a0
 		summarizeBy: none
 		sourceColumn: Dia da Semana
 		sortByColumn: 'Dia da Semana Número'
@@ -91,30 +105,35 @@ table Calendário
 	column 'Fim de Semana'
 		dataType: boolean
 		formatString: """Sim"";""Sim"";""Não"""
+		lineageTag: 2438e949-ae3f-413d-8bb3-5350a1ea6252
 		summarizeBy: none
 		sourceColumn: Fim de Semana
 
 	column Feriado
 		dataType: string
+		lineageTag: f45cc39e-95d3-45a9-97d3-2b06a95f6a04
 		summarizeBy: none
 		sourceColumn: Feriado
 
 	column 'É Feriado'
 		dataType: boolean
 		formatString: """Sim"";""Sim"";""Não"""
+		lineageTag: b75750aa-60c4-4a1a-9ebd-2662b844deae
 		summarizeBy: none
 		sourceColumn: É Feriado
 
 	column 'Dia Útil'
 		dataType: boolean
 		formatString: """Sim"";""Sim"";""Não"""
+		lineageTag: ff915b72-732c-4072-a656-4b6bd1ae0b35
 		summarizeBy: none
 		sourceColumn: Dia Útil
 
 	column 'Índice Dia Útil'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
+		lineageTag: 520276eb-776c-46fe-b44f-a0e9361894b7
 		summarizeBy: none
 		sourceColumn: Índice Dia Útil
 
@@ -122,21 +141,27 @@ table Calendário
 	column 'Recebimento Potencialmente Incompleto'
 		dataType: boolean
 		formatString: """Sim"";""Sim"";""Não"""
+		lineageTag: 0991651b-e271-4362-bb29-46470a49245c
 		summarizeBy: none
 		sourceColumn: Recebimento Potencialmente Incompleto
 
 	hierarchy 'Ano > Trimestre > Mês > Dia'
+		lineageTag: 6961a71c-96f6-4b3e-ad33-41b40f7d8023
 
 		level Ano
+			lineageTag: d14ce706-b216-42b6-8449-eb5a2e28be60
 			column: Ano
 
 		level Trimestre
+			lineageTag: 62b017fa-cd98-4f24-86d1-7dcde5c29874
 			column: Trimestre
 
 		level Mês
+			lineageTag: d81a6b60-47a1-4507-8a51-1914401f932e
 			column: Mês
 
 		level Dia
+			lineageTag: a8f50f4e-a953-4bee-a6ee-80e286bd78ca
 			column: Dia
 
 	partition Calendário = m
