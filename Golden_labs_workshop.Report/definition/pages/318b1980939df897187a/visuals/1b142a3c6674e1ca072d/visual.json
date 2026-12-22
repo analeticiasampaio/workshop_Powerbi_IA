@@ -17,22 +17,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "f_atendimento"
-                        }
-                      },
-                      "Property": "Valor"
+                    "SourceRef": {
+                      "Entity": "_Medidas"
                     }
                   },
-                  "Function": 0
+                  "Property": "Faturamento Faturado"
                 }
               },
-              "queryRef": "Sum(f_atendimento.Valor)",
-              "nativeQueryRef": "Sum of Valor"
+              "queryRef": "_Medidas.Faturamento Faturado",
+              "nativeQueryRef": "Faturamento Faturado"
             }
           ]
         }
@@ -43,23 +38,72 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "6a5017748beb60075bf2",
+        "name": "cf8805bdbb8979a1e8c5",
         "field": {
-          "Aggregation": {
+          "Measure": {
             "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "f_atendimento"
-                  }
-                },
-                "Property": "Valor"
+              "SourceRef": {
+                "Entity": "_Medidas"
               }
             },
-            "Function": 0
+            "Property": "Faturamento Faturado"
           }
         },
         "type": "Advanced"
+      },
+      {
+        "name": "5cc1a14f2482e082429d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Calendário"
+              }
+            },
+            "Property": "Ano"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "c",
+              "Entity": "Calendário",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "c"
+                          }
+                        },
+                        "Property": "Ano"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2025L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
       }
     ]
   }

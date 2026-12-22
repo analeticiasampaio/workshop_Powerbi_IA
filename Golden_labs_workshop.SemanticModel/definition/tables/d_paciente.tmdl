@@ -53,13 +53,13 @@ table d_paciente
 		annotation SummarizationSetBy = Automatic
 
 	column 'Data de Cadastro'
-		dataType: int64
-		formatString: 0
+		dataType: dateTime
+		formatString: dd/mm/yyyy
 		lineageTag: 219c2901-dedb-4726-a724-2ab53cc857fd
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Data de Cadastro
 
-		annotation SummarizationSetBy = Automatic
+		annotation UnderlyingDateTimeDataType = Date
 
 	partition d_paciente = m
 		mode: import
@@ -67,9 +67,10 @@ table d_paciente
 				let
 				    Source = Csv.Document(File.Contents("C:\Users\Utilizador\Documents\Obsidian\Second Brain\01 Projects\Conferences\Jornada de Dados\Golden Labs - Dataset\d_paciente.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"ID Paciente", type text}, {"Data de Nascimento", type date}, {"Sexo", type text}, {"Bairro", type text}, {"Cidade", type text}, {"UF", type text}, {"Data de Cadastro", Int64.Type}})
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"ID Paciente", type text}, {"Data de Nascimento", type date}, {"Sexo", type text}, {"Bairro", type text}, {"Cidade", type text}, {"UF", type text}, {"Data de Cadastro", Int64.Type}}),
+				    #"Data de Cadastro convertida" = Table.TransformColumns(#"Changed Type", {{"Data de Cadastro", each Date.FromText(Text.From(_), [Format = "yyyyMMdd"]), type date}})
 				in
-				    #"Changed Type"
+				    #"Data de Cadastro convertida"
 
 	annotation PBI_ResultType = Table
 
