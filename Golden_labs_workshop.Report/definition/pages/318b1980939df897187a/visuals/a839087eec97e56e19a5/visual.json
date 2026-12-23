@@ -1,0 +1,71 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "a839087eec97e56e19a5",
+  "position": {
+    "x": 1571.2504387651061,
+    "y": 30.808832132649137,
+    "z": 4000,
+    "height": 147.88239423671587,
+    "width": 324.51969846390426,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Data Última Atualização"
+                }
+              },
+              "queryRef": "_Medidas.Data Última Atualização",
+              "nativeQueryRef": "Data Última Atualização"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dados até'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "0b3da1f6582ec046b073",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Data Última Atualização"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

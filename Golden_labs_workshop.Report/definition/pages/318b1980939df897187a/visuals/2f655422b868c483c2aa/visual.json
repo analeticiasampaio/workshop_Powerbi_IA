@@ -1,0 +1,155 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "2f655422b868c483c2aa",
+  "position": {
+    "x": 24,
+    "y": 200,
+    "z": 5000,
+    "height": 150,
+    "width": 1872,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Faturamento Faturado"
+                }
+              },
+              "queryRef": "_Medidas.Faturamento Faturado",
+              "nativeQueryRef": "Faturamento Faturado"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Atendimentos"
+                }
+              },
+              "queryRef": "_Medidas.Atendimentos",
+              "nativeQueryRef": "Atendimentos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Pacientes Atendidos"
+                }
+              },
+              "queryRef": "_Medidas.Pacientes Atendidos",
+              "nativeQueryRef": "Pacientes Atendidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Pacientes Novos"
+                }
+              },
+              "queryRef": "_Medidas.Pacientes Novos",
+              "nativeQueryRef": "Pacientes Novos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicadores do período'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "7cc2499b0ba0a3e22c3c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Faturamento Faturado"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "26aaeae0dc1433b1db03",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Atendimentos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9e8c7d1ddeea6a68603d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Pacientes Atendidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3ad574b3c22e068700d6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Pacientes Novos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
